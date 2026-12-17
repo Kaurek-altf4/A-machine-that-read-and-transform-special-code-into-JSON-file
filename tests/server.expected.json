@@ -1,0 +1,12 @@
+{
+  "port": 8080,
+  "maxConnections": 100,
+  "database": {
+    "poolSize": 10,
+    "timeout": 30,
+    "replicas": {
+      "primary": 1,
+      "secondary": 2
+    }
+  }
+}

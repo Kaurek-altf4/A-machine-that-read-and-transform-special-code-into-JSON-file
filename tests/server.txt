@@ -1,0 +1,11 @@
+' Конфигурация сервера
+port: 0b1111110010000
+maxConnections: 0b1100100
+database: begin
+    poolSize := 0b1010;
+    timeout  := 0b11110;
+    replicas := begin
+        primary   := 0b1;
+        secondary := 0b10;
+    end;
+end

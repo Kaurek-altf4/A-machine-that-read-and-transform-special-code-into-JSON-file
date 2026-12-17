@@ -1,0 +1,16 @@
+{
+  "baseTimeout": 30,
+  "maxRetries": 3,
+  "network": {
+    "connectTimeout": 30,
+    "readTimeout": 30,
+    "retries": 3,
+    "fallback": {
+      "timeout": 30,
+      "retries": 3
+    }
+  },
+  "cache": {
+    "ttl": 60
+  }
+}

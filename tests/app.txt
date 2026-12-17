@@ -1,0 +1,15 @@
+' Настройки приложения
+baseTimeout: 0b11110
+maxRetries:  0b11
+network: begin
+    connectTimeout := @[baseTimeout];
+    readTimeout    := @[baseTimeout];
+    retries        := @[maxRetries];
+    fallback       := begin
+        timeout := @[baseTimeout];
+        retries := @[maxRetries];
+    end;
+end
+cache: begin
+    ttl := 0b111100;
+end

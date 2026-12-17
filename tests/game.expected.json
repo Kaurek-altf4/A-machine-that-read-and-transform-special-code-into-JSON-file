@@ -1,0 +1,15 @@
+{
+  "tileSize": 16,
+  "level": {
+    "width": 10,
+    "height": 12,
+    "spawn": {
+      "x": 3,
+      "y": 5
+    }
+  },
+  "enemies": {
+    "count": 8,
+    "difficulty": 5
+  }
+}
